@@ -43,10 +43,10 @@ Metaに関係するYouTube動画を見ていたときに知ったpotetoさんが
 | [#8 画面別テストケース](https://github.com/tikomo/library-learning-app/blob/main/articles/08-manual-test-cases.md) | [manual-testing](https://github.com/bmad-labs/skills/blob/main/skills/manual-testing/SKILL.md)（使用後、参考にして調整版を作成） | 人が読む画面別テストケースを作り、重複と権限を整理 | イメージに近い一覧ができた。ケースの採否や実行はこれから確認する |
 | [#9 テスト項目書のExcel出力](https://github.com/tikomo/library-learning-app/blob/main/articles/09-excel-test-cases.md) | Codex環境のspreadsheets | YAMLを中間ファイルにし、Pythonで画面別のExcelを作成 | 共通の前提とケースごとの条件を分けた、イメージに近い項目書ができた |
 | [#10 リリース前のシナリオテスト](https://github.com/tikomo/library-learning-app/blob/main/articles/10-release-scenario-tests.md) | [scenario-test-design](https://github.com/phatnguyen975/scenario-test-design/blob/main/SKILL.md)（本体を参照） | 基本の業務フローをシナリオにし、Playwrightで自動実行 | ３本が成功。詳細資料を取得できずスキル全体の適用は未確認。読み込み中の画面切り替えでエラーが一度発生 |
-| [#11 開発・保守の進め方](https://github.com/tikomo/library-learning-app/blob/main/articles/11-development-workflow.md) | なし | Issue、ブランチ、worktreeを使った運用を相談 | アプリがリリース済みだと仮定し、継続開発を試す方針を整理 |
-| [#12 開発用リポジトリとAIの作業準備](https://github.com/tikomo/library-learning-app/blob/main/articles/12-maintenance-repository.md) | prepare-issue-worktree（新規作成） | 別リポジトリに指示書・スキル・運用案を用意 | developへの取り込みとクローンを確認。実Issueを使ったAIでの通し確認はこれから |
 
 pstackのスキルは、Cursor向けのものをCodexで使えるよう、その都度調整しています。#8では別の公開元のmanual-testingを参考に、プロジェクト用の調整版を作りました。また、スキルを使わない場合との比較はしていないので、どこまでスキル自体の効果なのかは分かりません。
+
+アプリを作ってテストを用意するところで、このシリーズはいったん区切ります。続きは[AIとアプリ保守 #0](https://github.com/tikomo/library-learning-app/blob/main/articles/maintenance-00-introduction.md)として、既存アプリの修正・保守をAIと一緒に試していきます。
 
 ## このプロジェクト
 

@@ -1,8 +1,8 @@
-# AIとアプリ開発 #12｜開発用リポジトリとAIの作業準備
+# AIとアプリ保守 #2｜開発用リポジトリとAIの作業準備
 
 **個人的なおすすめ度：★★☆（仮）**　別リポジトリに履歴を引き継ぎ、AI向けの指示書とworktree準備スキルを置いた記録です。
 
-> このシリーズでは、学習用のWebアプリを作りながら、公開されているAIスキルを試しています。きっかけと全体像は[第0回](https://github.com/tikomo/library-learning-app/blob/main/articles/00-series-introduction.md)にまとめています。
+> このシリーズでは、完成したアプリの保守を題材に、Issueから修正・PRまでの流れをAIと一緒に試しています。きっかけと全体像は[第0回](https://github.com/tikomo/library-learning-app/blob/main/articles/maintenance-00-introduction.md)にまとめています。
 
 [前回](https://github.com/tikomo/library-learning-app/blob/main/articles/11-development-workflow.md)は、リリース済みのアプリを保守する想定で、ブランチやworktreeを使った進め方を考えました。今回は、別のリポジトリを用意し、クローン後にAIがその進め方を参照できるところまで準備します。
 

@@ -1,10 +1,10 @@
-# AIとアプリ開発 #11｜開発・保守の進め方を考える
+# AIとアプリ保守 #1｜開発・保守の進め方を考える
 
 **個人的なおすすめ度：★★☆（仮）**　Issueから修正・テスト・PRまでの流れを、AIと相談しながら整理した記録です。
 
-> このシリーズでは、学習用のWebアプリを作りながら、公開されているAIスキルを試しています。きっかけと全体像は[第0回](https://github.com/tikomo/library-learning-app/blob/main/articles/00-series-introduction.md)にまとめています。
+> このシリーズでは、完成したアプリの保守を題材に、Issueから修正・PRまでの流れをAIと一緒に試しています。きっかけと全体像は[第0回](https://github.com/tikomo/library-learning-app/blob/main/articles/maintenance-00-introduction.md)にまとめています。
 
-[前回](https://github.com/tikomo/library-learning-app/blob/main/articles/10-release-scenario-tests.md)までで、図書館アプリを作り、画面別のテスト項目書とリリース前のシナリオを用意しました。ここでいったん区切り、今度はアプリがリリース済みだと仮定して、不具合修正や機能追加を行う流れを試したくなりました。
+[前シリーズ](https://github.com/tikomo/library-learning-app/blob/main/articles/10-release-scenario-tests.md)では、図書館アプリを作り、画面別のテスト項目書とリリース前のシナリオを用意しました。ここでいったん区切り、今度はアプリがリリース済みだと仮定して、不具合修正や機能追加を行う流れを試したくなりました。
 
 一人で開発していると、ブランチの運用をあまり意識せずに進めることもあります。今回はIssueを起点に、AIと相談しながら作業場所を用意し、修正してPRを出すところまで、実際の開発に近い形を考えてみます。
 
