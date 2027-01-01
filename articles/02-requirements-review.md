@@ -63,7 +63,7 @@
 
 記事作成の相談など、本題から離れる一部のやり取りは省略する場合があります。
 
-ここからは、この記事に関係する実際の会話です。私の発言は、音声入力の言いよどみや明らかな誤変換を読みやすく整えています。Codexの表示メッセージは原文のままです。ツール呼び出しとブラウザー操作の完了表示は省いています。会話中のローカルファイルへのリンクや起動中のアプリのURLは、当時のものです。
+ここからは、この記事に関係する実際の会話です。私の発言は、音声入力の言いよどみや明らかな誤変換を読みやすく整えています。Codexの表示メッセージは、ローカルパスを省略または公開リンクに変更した箇所を除き原文のままです。ツール呼び出しとブラウザー操作の完了表示は省いています。会話中の起動中のアプリのURLは当時のものです。
 
 ### 私
 
@@ -124,9 +124,9 @@ Skill Creatorを使って、プロジェクト内に試作用スキルを作り�
 
 要件定義チェック編を別の記事として作り、実際に要件定義書をレビューしました。
 
-- [記事：要件定義のチェック編](<D:/(000)Projects-web/library-learning-app/articles/02-requirements-review.md>)
-- [レビュー結果の詳細](<D:/(000)Projects-web/library-learning-app/docs/reviews/01-requirements-reframe.md>)
-- [Codex向け試作スキル](<D:/(000)Projects-web/library-learning-app/.agents/skills/reframe-requirements/SKILL.md>)
+- [記事：要件定義のチェック編](https://github.com/tikomo/library-learning-app/blob/main/articles/02-requirements-review.md)
+- [レビュー結果の詳細](https://github.com/tikomo/library-learning-app/blob/main/docs/reviews/01-requirements-reframe.md)
+- [Codex向け試作スキル](https://github.com/tikomo/library-learning-app/blob/main/.agents/skills/reframe-requirements/SKILL.md)
 
 元にしたのは、potetoさんの[reframe](https://github.com/cursor/plugins/blob/main/pstack/skills/reframe/SKILL.md)です。もともとは要件レビュー専用ではないため、今回、視点を変えて考えるという特徴を残しながら、**確定事項・未決定事項・提案を分けて報告する**形に調整しました。公式のCodex移植版ではなく、このプロジェクト用の試作です。
 
@@ -190,10 +190,10 @@ Pythonについては、私の説明が紛らわしくてすみません。**Pyt
 
 リモートを `origin` として登録し、2本の記事にGitHubへのリンクを入れました。
 
-- [要件定義編](<D:/(000)Projects-web/library-learning-app/articles/01-requirements.md>)
-- [要件定義のチェック編](<D:/(000)Projects-web/library-learning-app/articles/02-requirements-review.md>)
+- [要件定義編](https://github.com/tikomo/library-learning-app/blob/main/articles/01-requirements.md)
+- [要件定義のチェック編](https://github.com/tikomo/library-learning-app/blob/main/articles/02-requirements-review.md)
 
-今後の記事にもリンクを記載するよう、[README](<D:/(000)Projects-web/library-learning-app/README.md>)に方針を残しています。
+今後の記事にもリンクを記載するよう、[README](https://github.com/tikomo/library-learning-app/blob/main/README.md)に方針を残しています。
 
 リモートへのプッシュはまだ行っていません。記事の修正やチェック編のファイルも、ローカルでは未コミットの状態です。
 
@@ -239,7 +239,7 @@ PyYAMLをインストールし、スキルの検証をやり直しました。�
 
 ### Codex
 
-[要件定義のチェック編](<D:/(000)Projects-web/library-learning-app/articles/02-requirements-review.md>)の冒頭に、試したきっかけと率直な感想を追記しました。
+[要件定義のチェック編](https://github.com/tikomo/library-learning-app/blob/main/articles/02-requirements-review.md)の冒頭に、試したきっかけと率直な感想を追記しました。
 
 今回のチェックでは意外な発見は多くなかったことを先に伝えつつ、元のスキルを調整して試した結果なので、スキル全体の評価とは分けて書いています。最後の感想も、冒頭と食い違わないように直しました。
 
@@ -261,8 +261,8 @@ PyYAMLをインストールし、スキルの検証をやり直しました。�
 
 シリーズ名を**「AIと業務アプリ開発」**に統一しました。
 
-- [#1｜AIと一緒に要件定義してみた](<D:/(000)Projects-web/library-learning-app/articles/01-requirements.md>)
-- [#2｜要件定義書をAIにチェックさせてみた](<D:/(000)Projects-web/library-learning-app/articles/02-requirements-review.md>)
+- [#1｜AIと一緒に要件定義してみた](https://github.com/tikomo/library-learning-app/blob/main/articles/01-requirements.md)
+- [#2｜要件定義書をAIにチェックさせてみた](https://github.com/tikomo/library-learning-app/blob/main/articles/02-requirements-review.md)
 
 両記事の冒頭には、使用したツールがCodex、モデルが **gpt-6.1-terra** であることも記載しました。
 

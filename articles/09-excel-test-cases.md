@@ -56,7 +56,7 @@ Excelの作成時には、このCodex環境にあらかじめ用意されてい�
 
 ## 作業中の会話ログ
 
-記事作成の相談など、本題から離れる一部のやり取りは省略する場合があります。私の発言は、音声入力の言いよどみや明らかな誤変換を、意味を変えない範囲で整えています。Codexの表示メッセージは原文のままです。ツール呼び出しや内部用の表示は省いています。
+記事作成の相談など、本題から離れる一部のやり取りは省略する場合があります。私の発言は、音声入力の言いよどみや明らかな誤変換を、意味を変えない範囲で整えています。Codexの表示メッセージは、ローカルパスを省略または公開リンクに変更した箇所を除き原文のままです。ツール呼び出しや内部用の表示は省いています。
 
 ### 私
 
@@ -152,13 +152,13 @@ Excelの見た目も確認し、分類・前提・手順・期待結果・結果
 
 Excelの初版を作りました。まずはこちらを開いて、項目の並びや見た目を確認してみてください。
 
-[テスト項目書を開く](<D:/\(000\)Projects-web/library-learning-app/docs/verification/excel/test-cases-20261231-145105-64007480.xlsx>)
+[テスト項目書を開く](https://github.com/tikomo/library-learning-app/blob/main/docs/verification/excel/test-cases-20261231-145105-64007480.xlsx)
 
 大分類・中分類・小分類のほか、前提、操作・手順、期待結果、結果、担当者、実施日を並べています。元の88ケースのうち「共通」は、一般ユーザーと管理者の結果を分けられるようにしたため、Excelでは97行です。**結果・担当者・日付はすべて空欄**です。
 
-[中間ファイルのYAML](<D:/\(000\)Projects-web/library-learning-app/docs/verification/manual-test-cases.yaml>)を更新して、[Pythonスクリプト](<D:/\(000\)Projects-web/library-learning-app/scripts/verification/export_test_cases.py>)からExcelを再生成できます。共通ケースの役割別の結果が別々に反映されることと、既存のExcelを上書きしないことを確認しました。Excelだけに入力した内容はYAMLには戻りません。
+[中間ファイルのYAML](https://github.com/tikomo/library-learning-app/blob/main/docs/verification/manual-test-cases.yaml)を更新して、[Pythonスクリプト](https://github.com/tikomo/library-learning-app/blob/main/scripts/verification/export_test_cases.py)からExcelを再生成できます。共通ケースの役割別の結果が別々に反映されることと、既存のExcelを上書きしないことを確認しました。Excelだけに入力した内容はYAMLには戻りません。
 
-通常のPythonへの `openpyxl` の追加はネットワーク制限でできなかったため、今回はCodex環境に付属するライブラリを使っています。[出力方法と注意点](<D:/\(000\)Projects-web/library-learning-app/docs/verification/excel-guide.md>)も残し、GitHubに反映済みです。
+通常のPythonへの `openpyxl` の追加はネットワーク制限でできなかったため、今回はCodex環境に付属するライブラリを使っています。[出力方法と注意点](https://github.com/tikomo/library-learning-app/blob/main/docs/verification/excel-guide.md)も残し、GitHubに反映済みです。
 
 ---
 
@@ -198,7 +198,7 @@ Excelの初版を作りました。まずはこちらを開いて、項目の並
 
 ### Codex
 
-画面ごとにシートを分けた[テスト項目書の改訂版](<D:/(000)Projects-web/library-learning-app/docs/verification/excel/test-cases-20261231-150244-fc586818.xlsx>)を作りました。
+画面ごとにシートを分けた[テスト項目書の改訂版](https://github.com/tikomo/library-learning-app/blob/main/docs/verification/excel/test-cases-20261231-150244-fc586818.xlsx)を作りました。
 
 各シートの上部に「一般ユーザーでログインして蔵書検索を開く」などの**画面共通の前提**を置き、各行には「対象の本を借りている」などの**ケース固有の前提**を記載しています。個別の前提が空欄の行は、条件がないと確定したわけではなく、手順も含めてレビューする状態です。
 
@@ -208,7 +208,7 @@ Excelの初版を作りました。まずはこちらを開いて、項目の並
 
 コード上は、HTTPエラーのメッセージやステータスを取り出して画面に表示する共通処理があります。ただし、今回それぞれのエラーを発生させて表示を確認したわけではありません。特に保存中の通信切断では、**サーバー側の処理が完了している可能性もある**ため、「保存されなかった」と決めつけず、結果をどう確認するかも考えたいです。
 
-追加候補は[説明資料](<D:/(000)Projects-web/library-learning-app/docs/verification/excel-guide.md>)に記録し、ケースへの追加と優先度は未決定にしています。変更はGitHubにも反映済みです。
+追加候補は[説明資料](https://github.com/tikomo/library-learning-app/blob/main/docs/verification/excel-guide.md)に記録し、ケースへの追加と優先度は未決定にしています。変更はGitHubにも反映済みです。
 
 ---
 
