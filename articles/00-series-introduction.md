@@ -46,7 +46,7 @@ Metaに関係するYouTube動画を見ていたときに知ったpotetoさんが
 
 pstackのスキルは、Cursor向けのものをCodexで使えるよう、その都度調整しています。#8では別の公開元のmanual-testingを参考に、プロジェクト用の調整版を作りました。また、スキルを使わない場合との比較はしていないので、どこまでスキル自体の効果なのかは分かりません。
 
-アプリを作ってテストを用意するところで、このシリーズはいったん区切ります。続きは[AIとアプリ保守 #0](https://github.com/tikomo/library-learning-app/blob/main/articles/maintenance-00-introduction.md)として、既存アプリの修正・保守をAIと一緒に試していきます。
+アプリを作ってテストを用意するところで、このシリーズはいったん区切ります。続きは[AIとアプリ保守 #0](https://github.com/tikomo/library-app-maintenance-lab/blob/main/articles/00-introduction.md)として、既存アプリの修正・保守をAIと一緒に試していきます。
 
 ## このプロジェクト
 
